@@ -28,7 +28,7 @@
 
 <img src="https://raw.githubusercontent.com/Lovable-Pet/.github/main/profile/assets/screen_ar.jpg" width="100%" alt="AR과 3D: AR 안내, 우리 집 바닥에, 화면 안 3D">
 
-https://github.com/user-attachments/assets/d122690d-8b33-457e-8f53-83ea40743aef
+https://github.com/user-attachments/assets/eeba59d1-d558-4574-ab5b-1ac579ab3f7a
 
 <br>
 
